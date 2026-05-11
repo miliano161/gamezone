@@ -1,0 +1,314 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0d0d0d;
+    color: white;
+}
+h1{
+    color: cyan;
+}
+h2{
+    color: cyan;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #111;
+    padding: 15px 20px;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar li {
+    margin-left: 15px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+}
+
+.navbar a:hover {
+    color: cyan;
+}
+
+.games {
+    padding: 30px;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #111;
+    width: 260px;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: left;
+    text-decoration: none;
+    color: cyan;
+    display: block;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.img-box {
+    width: 100%;
+    height: 160px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.card h3 {
+    margin: 10px 0 5px;
+}
+
+.card p {
+    color: #ccc;
+}
+
+.center-page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.galerie {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.galerie h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: cyan;
+}
+
+.galerie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.galerie-item {
+    background-color: #111;
+    border-radius: 10px;
+    overflow: hidden;
+    aspect-ratio: 16 / 9;
+}
+
+.galerie-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.galerie-item.video video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.contact {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.contact h2 {
+    color: cyan;
+    margin-bottom: 30px;
+}
+
+form {
+    max-width: 400px;
+    margin: 0 auto;
+    background: #111;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    background: #222;
+    border: none;
+    border-radius: 5px;
+    color: white;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: cyan;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #00cccc;
+}
+
+
+.blog {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.blog h2 {
+    text-align: center;
+    color: cyan;
+    margin-bottom: 40px;
+}
+
+.article {
+    display: flex;
+    gap: 20px;
+    background: #111;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.article img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.article-texte {
+    padding: 15px;
+}
+
+.article-texte h3 {
+    color: cyan;
+    margin-bottom: 10px;
+}
+
+.apropos {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.apropos h2 {
+    color: cyan;
+    margin-bottom: 30px;
+}
+
+.apropos img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    margin-bottom: 30px;
+}
+
+.apropos p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+    text-align: left;
+}
+
+.faq {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.faq h2 {
+    text-align: center;
+    color: cyan;
+    margin-bottom: 40px;
+}
+
+.question {
+    background: #111;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.question h3 {
+    color: cyan;
+    margin-bottom: 10px;
+}
+
+
+.temoignages {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.temoignages h2 {
+    text-align: center;
+    color: cyan;
+    margin-bottom: 40px;
+}
+
+.avis {
+    display: flex;
+    gap: 20px;
+    background: #111;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    align-items: center;
+}
+
+.avis img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.avis-texte h3 {
+    color: cyan;
+    margin-bottom: 10px;
+}
+
+footer {
+    background: #111;
+    text-align: center;
+    padding: 15px;
+    margin-top: 300px;
+}
